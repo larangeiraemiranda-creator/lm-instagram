@@ -1,0 +1,49 @@
+name: Publicar Instagram
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "check = so testa o token, sem publicar; publicar = roda a fila agora"
+        required: true
+        default: check
+        type: choice
+        options: [check, publicar]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar-instagram
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Testar token
+        if: github.event_name == 'workflow_dispatch' && inputs.modo == 'check'
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: python scripts/publish.py --check
+      - name: Publicar posts vencidos
+        if: github.event_name == 'schedule' || inputs.modo == 'publicar'
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: python scripts/publish.py
+      - name: Gravar status na fila
+        if: always() && (github.event_name == 'schedule' || inputs.modo == 'publicar')
+        run: |
+          if ! git diff --quiet queue.json; then
+            git config user.name "lm-publicador"
+            git config user.email "actions@users.noreply.github.com"
+            git add queue.json
+            git commit -m "Atualiza status da fila de publicacao"
+            git push
+          fi
