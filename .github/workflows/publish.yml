@@ -6,11 +6,15 @@ on:
   workflow_dispatch:
     inputs:
       modo:
-        description: "check = so testa o token, sem publicar; publicar = roda a fila agora"
+        description: "check = so testa o token; audios = lista musicas liberadas em alta; publicar = roda a fila agora"
         required: true
         default: check
         type: choice
-        options: [check, publicar]
+        options: [check, audios, publicar]
+      busca:
+        description: "audios: termo de busca opcional (vazio = em alta)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -32,6 +36,18 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
         run: python scripts/publish.py --check
+      - name: Listar musicas liberadas
+        if: github.event_name == 'workflow_dispatch' && inputs.modo == 'audios'
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          AUDIO_BUSCA: ${{ inputs.busca }}
+        run: |
+          python scripts/publish.py --audios
+          git config user.name "lm-publicador"
+          git config user.email "actions@users.noreply.github.com"
+          git add audios.json
+          git commit -m "Atualiza lista de musicas liberadas" || true
+          git push
       - name: Publicar posts vencidos
         if: github.event_name == 'schedule' || inputs.modo == 'publicar'
         env:
