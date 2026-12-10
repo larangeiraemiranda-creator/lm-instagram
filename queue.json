@@ -14,8 +14,13 @@
       "media/2026-12-10-auxilio-acidente/07.jpg",
       "media/2026-12-10-auxilio-acidente/08.jpg"
     ],
-    "status": "pendente",
+    "status": "publicado",
     "approved_by": "João",
-    "approved_at": "2026-12-10"
+    "approved_at": "2026-12-10",
+    "result": {
+      "media_id": "18157789783548304",
+      "permalink": "https://www.instagram.com/p/DgyO9ndoPLr/",
+      "published_at": "2026-12-10T22:31:29.657045+00:00"
+    }
   }
 ]
