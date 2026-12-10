@@ -7,6 +7,8 @@ guardado no segredo IG_TOKEN. Midias servidas pelo GitHub Pages deste repositori
 Modos:
   python scripts/publish.py            -> publica o que estiver vencido
   python scripts/publish.py --check    -> so confere token e acesso, nao publica nada
+  python scripts/publish.py --audios   -> lista musicas em alta liberadas para uso por terceiros
+                                          (Instagram Audio API) e grava em audios.json; nao publica nada
 """
 import json
 import os
@@ -116,6 +118,12 @@ def publish(post):
                   "caption": caption, "share_to_feed": "true"}
         if post.get("cover"):
             params["cover_url"] = media_url(post["cover"])
+        if post.get("audio_id"):  # musica liberada para terceiros (Instagram Audio API)
+            params["audio_configuration"] = json.dumps({
+                "audio_id": str(post["audio_id"]),
+                "audio_volume": int(post.get("audio_volume", 100)),
+                "video_volume": int(post.get("video_volume", 0)),
+            })
         c = api("POST", f"{IG_USER_ID}/media", params)
         cid = c["id"]
         wait_container(cid)
@@ -152,6 +160,20 @@ def main():
                   {"fields": "quota_usage,config"})
         print(f"OK: token valido para @{me.get('username')} "
               f"({me.get('media_count')} posts). Limite de publicacao: {lim}")
+        return
+
+    if "--audios" in sys.argv:
+        termo = os.environ.get("AUDIO_BUSCA", "").strip()
+        params = {"audio_type": "music", "user_id": IG_USER_ID}
+        if termo:
+            params["search_query"] = termo
+        res = api("GET", "ig_audio", params)
+        out = {"gerado_em": datetime.now(timezone.utc).isoformat(),
+               "busca": termo or "(em alta)", "resultado": res}
+        with open("audios.json", "w", encoding="utf-8") as fh:
+            json.dump(out, fh, ensure_ascii=False, indent=2)
+            fh.write("\n")
+        print(f"OK: {len(res.get('data', []))} faixas gravadas em audios.json")
         return
 
     with open(QUEUE, encoding="utf-8") as fh:
