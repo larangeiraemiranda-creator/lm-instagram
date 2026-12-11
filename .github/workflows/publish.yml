@@ -6,11 +6,11 @@ on:
   workflow_dispatch:
     inputs:
       modo:
-        description: "check = so testa o token; audios = lista musicas liberadas em alta; publicar = roda a fila agora"
+        description: "check = so testa o token; audios = lista musicas liberadas em alta; importar = copia midias aprovadas do Drive (importar.json); publicar = roda a fila agora"
         required: true
         default: check
         type: choice
-        options: [check, audios, publicar]
+        options: [check, audios, importar, publicar]
       busca:
         description: "audios: termo de busca opcional (vazio = em alta)"
         required: false
@@ -47,6 +47,15 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add audios.json
           git commit -m "Atualiza lista de musicas liberadas" || true
+          git push
+      - name: Importar midias do Drive
+        if: github.event_name == 'workflow_dispatch' && inputs.modo == 'importar'
+        run: |
+          python scripts/importar.py
+          git config user.name "lm-publicador"
+          git config user.email "actions@users.noreply.github.com"
+          git add media
+          git commit -m "Importa midias aprovadas do Drive" || true
           git push
       - name: Publicar posts vencidos
         if: github.event_name == 'schedule' || inputs.modo == 'publicar'
