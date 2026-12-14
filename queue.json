@@ -35,9 +35,14 @@
     "audio_id": "1140746657814530",
     "audio_volume": 100,
     "video_volume": 0,
-    "status": "pendente",
+    "status": "publicado",
     "approved_by": "João",
-    "approved_at": "2026-12-10"
+    "approved_at": "2026-12-10",
+    "result": {
+      "media_id": "18131785138910232",
+      "permalink": "https://www.instagram.com/reel/Dg71lXrxRpm/",
+      "published_at": "2026-12-14T16:02:39.382657+00:00"
+    }
   },
   {
     "id": "2026-12-15-estabilidade-acidente",
