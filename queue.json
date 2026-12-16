@@ -95,9 +95,14 @@
     "audio_id": "1072690055502481",
     "audio_volume": 100,
     "video_volume": 0,
-    "status": "pendente",
+    "status": "publicado",
     "approved_by": "João",
-    "approved_at": "2026-12-16"
+    "approved_at": "2026-12-16",
+    "result": {
+      "media_id": "18123547136055566",
+      "permalink": "https://www.instagram.com/reel/DhA7Gn9goxY/",
+      "published_at": "2026-12-16T15:26:08.781954+00:00"
+    }
   },
   {
     "id": "2026-12-17-airbag-defeito",
