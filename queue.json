@@ -79,9 +79,14 @@
       "media/2026-12-16-milhas-heranca/05.jpg",
       "media/2026-12-16-milhas-heranca/06.jpg"
     ],
-    "status": "pendente",
+    "status": "publicado",
     "approved_by": "João",
-    "approved_at": "2026-12-10"
+    "approved_at": "2026-12-10",
+    "result": {
+      "media_id": "18042450827854756",
+      "permalink": "https://www.instagram.com/p/DhBiucYG-d2/",
+      "published_at": "2026-12-16T21:12:57.709641+00:00"
+    }
   },
   {
     "id": "2026-12-16-fim-escala-6x1",
