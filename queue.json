@@ -117,9 +117,14 @@
     "media": [
       "media/2026-12-17-airbag-defeito/01.jpg"
     ],
-    "status": "pendente",
+    "status": "publicado",
     "approved_by": "João",
-    "approved_at": "2026-12-10"
+    "approved_at": "2026-12-10",
+    "result": {
+      "media_id": "17996181617858156",
+      "permalink": "https://www.instagram.com/p/DhEOsHoj7aA/",
+      "published_at": "2026-12-17T22:15:59.130449+00:00"
+    }
   },
   {
     "id": "2026-12-18-perfil-excluido",
