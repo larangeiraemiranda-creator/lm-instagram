@@ -1,106 +1,97 @@
 {
-  "gerado_em": "2026-12-17T04:21:57.043747+00:00",
-  "busca": "suspense",
+  "gerado_em": "2026-12-17T04:24:05.775902+00:00",
+  "busca": "tension",
   "resultado": {
     "audio": [
       {
-        "audio_id": "3235877029922052",
-        "duration_in_ms": 183751,
-        "title": "Love Returns",
-        "cover_artwork_thumbnail_uri": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/462111264_1082739397190265_2238300737158058708_n.jpg?stp=c0.0.1536.1536a_dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=ceyUtnyhkp8Q7kNvwHOFHVp&_nc_oc=AdoKbZLO5scMGJDQsxrSg3zt0yEXEs7PdVMzf5WoODgkvvFfNWWhiB7T8uhDGDXyhvU&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&edm=AOP_XFkEAAAA&_nc_gid=MeZiuuxP8Ri1V_wRrugCNw&oh=00_AQVsV1bsWvXKGep0EMPO7iID--fXhQ2zVNOyzvllVvn5Sw&oe=6B292ADB",
-        "display_artist": "Sam Marshall",
+        "audio_id": "865124714069082",
+        "duration_in_ms": 226675,
+        "title": "Tension",
+        "cover_artwork_thumbnail_uri": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/406422234_850563453736891_3826750759428025347_n.jpg?stp=dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=yjD90l0DihYQ7kNvwE3SKG0&_nc_oc=Adr-KhOAg3Vb3mBQzOkFW5C6SZ7J4pwBDahTfn1Z4UjjsE1PGRk1zLXWdC5E24iNp_s&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&edm=AOP_XFkEAAAA&_nc_gid=Q7ZmBNaEN_bOOoANFD367Q&oh=00_AQWM6g5I4racG0CFILD1-wHkFZuT1wnPuFSszcULYOFv2w&oe=6B29425F",
+        "display_artist": "Symphonic Planet",
         "audio_type": "music",
-        "download_url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m69/AQPBzwuWKzo3hfKh5J70LaCn3REo7e-jamao3JRmpNT5P7MKO1sYk2iUBbc9Vqd-W540tZCcsChwdABDpvsmDd2s.mp4?strext=1&_nc_cat=104&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=GBirg0Kpay8Q7kNvwFB30jN&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpb19hYWNwXzQ4X2ZyYWdfMl9hdWRpbyIsInhwdl9hc3NldF9pZCI6MTE3MTk4Njg1NDQ1NTg3MSwiYXNzZXRfYWdlX2RheXMiOjM4NSwidmlfdXNlY2FzZV9pZCI6MTA1NjgsImR1cmF0aW9uX3MiOjE4MywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcAAAA&_nc_enc=U0kBa8xsis22r_T7QF7rI3GIJa3_JplohGe4Cwtv_PCaLmh1b7y-_37ZJj5mWHeE7S7Snoj_i0U1lCjrFtm9zN1fqtSuet0QOqvR&oh=00_AQXQ1sCnYP6K1Qz41FDOBDWZiMBiH6onDZ57vYOgoE78rQ&oe=6B292FF2&dl=1"
+        "download_url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m69/AQPR2kvOb6DZ7dxOKGF0rtsAbazJ5RoBcJ9BDFHl-Y1p-zFkpExi3aeNvaftNNvqOFpns_nd5wjbrwHF9oMW2pJw.mp4?strext=1&_nc_cat=1&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=GYrFd5WFXfEQ7kNvwFlE5rv&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpb19hYWNwXzQ4X2ZyYWdfMl9hdWRpbyIsInhwdl9hc3NldF9pZCI6OTY3Mzc1NzU0OTgyNjY0LCJhc3NldF9hZ2VfZGF5cyI6MjA1MSwidmlfdXNlY2FzZV9pZCI6MTA1NjgsImR1cmF0aW9uX3MiOjIyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&edm=AOP_XFkEAAAA&_nc_zt=28&_nc_ct=FQI1CiwcAAAA&_nc_enc=U0e4DWahJ4g9BURRBOMcZDR8CIysG0onpquY4Yeql83oiYhXDNY3VVCPA7lPdOK6fBXt3Jpu4xiSQWuMGf9t_Aa810DRLykPaosN&oh=00_AQWyxzuxBVRNdj-Yn5ThLkA2AMbKG9gk9n64cZYqnIrJzA&oe=6B293A2D&dl=1"
       },
       {
-        "audio_id": "1822151564904328",
-        "duration_in_ms": 188973,
-        "title": "Murder Mystery",
-        "cover_artwork_thumbnail_uri": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/462111264_1082739397190265_2238300737158058708_n.jpg?stp=c0.0.1536.1536a_dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=ceyUtnyhkp8Q7kNvwHOFHVp&_nc_oc=AdoKbZLO5scMGJDQsxrSg3zt0yEXEs7PdVMzf5WoODgkvvFfNWWhiB7T8uhDGDXyhvU&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&edm=AOP_XFkEAAAA&_nc_gid=MeZiuuxP8Ri1V_wRrugCNw&oh=00_AQVsV1bsWvXKGep0EMPO7iID--fXhQ2zVNOyzvllVvn5Sw&oe=6B292ADB",
-        "display_artist": "Sam Marshall",
+        "audio_id": "1013491503978128",
+        "duration_in_ms": 179165,
+        "title": "Movie Magic",
+        "cover_artwork_thumbnail_uri": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/301515911_425749562870944_7980048336663388167_n.jpg?stp=dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=pZN9088kU_YQ7kNvwG6vRvD&_nc_oc=AdqK3zYaZ1bmuM4yO-pkJ_1kRKOXYFk3FgZddGt_HuLdXl6Fd1uWN0N9xD4G64PA2Cs&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&edm=AOP_XFkEAAAA&_nc_gid=Q7ZmBNaEN_bOOoANFD367Q&oh=00_AQX0PSl5DIYGGw9o_JNgFVednWsNqFdnoC3144ZpAU1nOg&oe=6B293006",
+        "display_artist": "Global Genius",
         "audio_type": "music",
-        "download_url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m69/AQOTYdZaHx0mjx_4Nkd5z2O_p0c4n5NtPHMDamjGsP5-_7WPIdDKaeLmtuHB81Qr7DmEiMhN3kLsiyRa7cLdlIlt.mp4?strext=1&_nc_cat=101&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=qI4ZA7vE4qwQ7kNvwFJEDe6&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpb19hYWNwXzQ4X2ZyYWdfMl9hdWRpbyIsInhwdl9hc3NldF9pZCI6MTEzNTk0MDEzNDE5ODE0MywiYXNzZXRfYWdlX2RheXMiOjEwNDksInZpX3VzZWNhc2VfaWQiOjEwNTY4LCJkdXJhdGlvbl9zIjoxODgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcAAAA&_nc_enc=U22t_9aNqga4hT2p3yOFGlUkJDb9P3dan-D7QIcMqo_2Ya14A8PBlpnFWYwu1C_C80bdMwzqbbfYgZWTadqXFiyA6cjKPVTtUOCt&oh=00_AQXCIbr6GH8ezCmToZfd0RoVB0AiZ2ymtxWEY6WWLgAniA&oe=6B2951A9&dl=1"
+        "download_url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m69/AQNfnAN1fPfYnUhDaN7tJaAhwFY5kHjIhf_88cM3duQdXf0GZSRDtznCqebTJf_ByWwPuNjjKmLyKZYokoXVvJVJ.mp4?strext=1&_nc_cat=1&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=4Y87ofSK6t0Q7kNvwFEY7-B&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpb19hYWNwXzQ4X2ZyYWdfMl9hdWRpbyIsInhwdl9hc3NldF9pZCI6MzQzOTE1ODkyOTU0OTQzOCwiYXNzZXRfYWdlX2RheXMiOjY1NiwidmlfdXNlY2FzZV9pZCI6MTA4MjIsImR1cmF0aW9uX3MiOjE3OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&edm=AOP_XFkEAAAA&_nc_zt=28&_nc_ct=FQI1CiwcAAAA&_nc_enc=UwPRzI_it-bCn3NKUfFm6mH_tjon5EeDnNylRtv4phVp6Xezzhq9lxjhja4HPA1xyTl5Ko59JM14VZO5WDG_uhatns1Hx_A4704Z&oh=00_AQU1-S17Nn0SEzQqghuN7Jj_EiIFmfMHyrLo3u3D99ZdbQ&oe=6B2928AC&dl=1"
+      },
+      {
+        "audio_id": "1090923063181541",
+        "duration_in_ms": 132732,
+        "title": "Invincible",
+        "cover_artwork_thumbnail_uri": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/469664734_1119322796867067_2405028789482486743_n.jpg?stp=c159.159.682.682a_dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=w6MvElI60YMQ7kNvwHZAJMG&_nc_oc=AdoK78TnZjdD7efS-3xySzGD_YNEI5EyT_0CEdFWhH7i7NKVHKaKVJQl-6lz-wKAGOs&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&edm=AOP_XFkEAAAA&_nc_gid=Q7ZmBNaEN_bOOoANFD367Q&oh=00_AQXM4BTgjGC7gi2bYnHrkAPtIStWm55PIWWTgYLt1gZgMw&oe=6B2938FD",
+        "display_artist": "Giulio Cercato",
+        "audio_type": "music",
+        "download_url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m69/AQOFZB3ko4zv33OsjZPPrYlTtVPWiQLeX31KDETCGr_YczIhaGe3BqdHZsKABoKoSxUmd42bTuYaXSiJf5nHQNJr.mp4?strext=1&_nc_cat=109&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=-Zb9zHLvTmAQ7kNvwEa-W4s&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpb19hYWNwXzQ4X2ZyYWdfMl9hdWRpbyIsInhwdl9hc3NldF9pZCI6NDI2OTQ0Njk5NjcxMjczNywiYXNzZXRfYWdlX2RheXMiOjQ5OSwidmlfdXNlY2FzZV9pZCI6MTA1NjgsImR1cmF0aW9uX3MiOjEzMiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcAAAA&_nc_enc=U_54wJUUuBDBiATsEEu4vsJh0G5PNK74EehqBRPc3nQ0MlnHo0WBL4vHL_f_5jCIHnwBPalpYbqyA0UDERd7uRceb0EmZuk0_VgL&oh=00_AQUvML5kM5zhwbQb82O7Q8vX_K2i56rw4R4ZWgmcMBGPUQ&oe=6B29294D&dl=1"
       },
       {
         "audio_id": "2569981020089689",
         "duration_in_ms": 61531,
         "title": "Momentum Rising",
-        "cover_artwork_thumbnail_uri": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/568451712_1862318028054615_7997280472331703566_n.jpg?stp=dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=dZTbOhuI73gQ7kNvwEdjLst&_nc_oc=AdoV8oqPQlyA5E7HSHAvpKtq3-0s1KrLvm7wAHGiJXZ_9qxfHIlHrTtxiY8iO2Tl8uo&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&edm=AOP_XFkEAAAA&_nc_gid=MeZiuuxP8Ri1V_wRrugCNw&oh=00_AQW2hxizOT-w7c71yqoapeAtCt2_L6obIunN2niSn-CJoA&oe=6B293DC5",
+        "cover_artwork_thumbnail_uri": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/568451712_1862318028054615_7997280472331703566_n.jpg?stp=dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=dZTbOhuI73gQ7kNvwG8e28y&_nc_oc=AdoN5nN5FXWFetFrfLQNgbd7WKIibS6gHRisBrh1qTWag3bY3XOGwZDFoq6refo9NxQ&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&edm=AOP_XFkEAAAA&_nc_gid=Q7ZmBNaEN_bOOoANFD367Q&oh=00_AQUi0JllxFDvNWJf0V6FMgUs7ubMCl8kVq7FJt7Jy3QdzA&oe=6B293DC5",
         "display_artist": "Auralux",
         "audio_type": "music",
-        "download_url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m69/AQONnRhS0PK6sAOoq9bMFkFlWK3Cv0Ykw7Q5Lz3wZeG_-570DRsACdWM4snes-l9sEsNO6HvaF30vCRvAtD41LwV.mp4?strext=1&_nc_cat=106&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=FdftujQBQsIQ7kNvwEXpZmW&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpb19hYWNwXzQ4X2ZyYWdfMl9hdWRpbyIsInhwdl9hc3NldF9pZCI6OTI0NTU4MDk0MDU4NDQ0LCJhc3NldF9hZ2VfZGF5cyI6MTE5LCJ2aV91c2VjYXNlX2lkIjoxMDU2OCwiZHVyYXRpb25fcyI6NjEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcAAAA&_nc_enc=UwdBuw1yTLjky8WPi5yFqGlCAP8pxUR85Jfi5PavgbnIpRGAulqFN4-VK3wy9AXluJue-1vKw4WecPoViPpn6hWeQ7wu9_CRi8Ff&oh=00_AQX1ad8f6SuxVeuCcmY8D7rU-gD7d4FKg-FbJCRQLXoI7Q&oe=6B294584&dl=1"
+        "download_url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m69/AQONnRhS0PK6sAOoq9bMFkFlWK3Cv0Ykw7Q5Lz3wZeG_-570DRsACdWM4snes-l9sEsNO6HvaF30vCRvAtD41LwV.mp4?strext=1&_nc_cat=106&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=FdftujQBQsIQ7kNvwHlvjAd&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpb19hYWNwXzQ4X2ZyYWdfMl9hdWRpbyIsInhwdl9hc3NldF9pZCI6OTI0NTU4MDk0MDU4NDQ0LCJhc3NldF9hZ2VfZGF5cyI6MTE5LCJ2aV91c2VjYXNlX2lkIjoxMDU2OCwiZHVyYXRpb25fcyI6NjEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcAAAA&_nc_enc=U4neMZXoQSrddXkXTIC2ZQ0uOjAnQTFw0U0w1tPqXDA7ZTlcudm6lD6IuH96iypTYZOb0Qkk80M7NfbfSs4SMXgABUFyk7qJsf41&oh=00_AQUBGTtT_RdnBoy3yJe98LHEmOZPrZfL1tD0lC_Ah6hKOw&oe=6B294584&dl=1"
       },
       {
-        "audio_id": "1540203780902701",
-        "duration_in_ms": 63010,
-        "title": "Mistletoe Memories",
-        "cover_artwork_thumbnail_uri": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/549210763_1862726394680445_774189261934906390_n.jpg?stp=dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=wq0mH1xFeocQ7kNvwGytUTf&_nc_oc=Adr8sN1385IMXDGuVeJ0nFRIMzYE7i0qGKHRRKQuUXLNnjzsb_silYhsA71pK7jbQkY&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&edm=AOP_XFkEAAAA&_nc_gid=MeZiuuxP8Ri1V_wRrugCNw&oh=00_AQWyZ084YTFTYB0h02VcsF5uql3juAcuntPMd1Zl-GrVUA&oe=6B292658",
-        "display_artist": "Magnetic Sirens",
+        "audio_id": "1590653441788978",
+        "duration_in_ms": 183600,
+        "title": "Shield",
+        "cover_artwork_thumbnail_uri": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/462111264_1082739397190265_2238300737158058708_n.jpg?stp=c0.0.1536.1536a_dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=ceyUtnyhkp8Q7kNvwED0I9k&_nc_oc=AdpSJsCCI7DJ1T0JsodOFhbDmrAa-oJNY0YqLM6NoUxJRBeZ8T9yg7Irp3t-iP5CkTk&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&edm=AOP_XFkEAAAA&_nc_gid=Q7ZmBNaEN_bOOoANFD367Q&oh=00_AQWrWSA2YkEqe9fhTQHb_l9W-P0ltmjpqZoYmoDCk7srMA&oe=6B292ADB",
+        "display_artist": "Sam Marshall",
         "audio_type": "music",
-        "download_url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m69/AQMvR2pvmNL2GjTdHpZSdu1i_ywnHVYTwBADGvTwQg2USgbce5O298lpHE-IEmMVFVE2xeDvJg5CqtVgegZkmOiX.mp4?strext=1&_nc_cat=105&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=sQKC0ASnakUQ7kNvwF9HaIG&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpb19hYWNwXzQ4X2ZyYWdfMl9hdWRpbyIsInhwdl9hc3NldF9pZCI6MTk3MDYzNDE3MzU2MTM1MSwiYXNzZXRfYWdlX2RheXMiOjE3MCwidmlfdXNlY2FzZV9pZCI6MTA1NjgsImR1cmF0aW9uX3MiOjYzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcAAAA&_nc_enc=U1t8TeX6S4tBP00ndG6hNmTUlJWNLboshAkDZUErLvwvucmdgK51Q9ab3V8z8f_bQa5LjiXTvwdcCBJWEPsL35aNPdkOaxSYSNMh&oh=00_AQUTAbjTunbRIZYuXrCM5AQ5XKv4ljgqycoS75bzr3r_Ww&oe=6B293DD1&dl=1"
+        "download_url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m69/AQNxe0vqfQz45U6nfjraMJQn1nBFJYFABtpQMBzFOBxGW8oW99D9afnYTJn2jLQCP0-6pGRX-MU2-3sHbxFij_85.mp4?strext=1&_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=WydgUMaRIGMQ7kNvwH1DQCN&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpb19hYWNwXzQ4X2ZyYWdfMl9hdWRpbyIsInhwdl9hc3NldF9pZCI6ODQ4NjI5OTczOTQ4MDUzLCJhc3NldF9hZ2VfZGF5cyI6OTg5LCJ2aV91c2VjYXNlX2lkIjoxMDU2OCwiZHVyYXRpb25fcyI6MTgzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcAAAA&_nc_enc=U7xDuO-pyWhDoJ3SvT_iKOg4kgRVOkPEgoNrtAyrAdW9GhlSlMROVOF_CqsI65izAAv4Av_AzDwHJ_-F8lzpkTXzlqzh74SdAdkm&oh=00_AQUiYz1cLnC3E3_ctmHJOLM1zb9zg-5-RnUIdB2-WGsNsA&oe=6B2935C0&dl=1"
       },
       {
-        "audio_id": "301217220399014",
-        "duration_in_ms": 57500,
-        "title": "Scary Horror",
+        "audio_id": "957044555314519",
+        "duration_in_ms": 270610,
+        "title": "Soft Murmurs",
         "cover_artwork_thumbnail_uri": "https://static.xx.fbcdn.net/rsrc.php/yM/r/LXmIH1W7DBC.webp",
-        "display_artist": "Scott Dugdale",
+        "display_artist": "Marshall Watson",
         "audio_type": "music",
-        "download_url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m69/AQOkrSsBVYhc9UtPGxeckYzuriRMni21Z6K5MBVGbTMIb-EicG3Rve7c9nvcr_N5xlvbSlnYLT7qof777pO9j2ji.mp4?strext=1&_nc_cat=107&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=Mmbeoobv8wkQ7kNvwEmcK6j&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpb19hYWNwXzQ4X2ZyYWdfMl9hdWRpbyIsInhwdl9hc3NldF9pZCI6MTUwNTAxNzM5MDIyNzQwMSwiYXNzZXRfYWdlX2RheXMiOjMyOTksInZpX3VzZWNhc2VfaWQiOjEwNTY4LCJkdXJhdGlvbl9zIjo1NywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcAAAA&_nc_enc=U-cHHer3zSJz5E22wRySaJaspY1ouAKvOGZt7Uef6AtbzkhcdVkOyENSXDVrs_WQr7-QdNMPXwVK_8JwwPcfPX6GgkYbYjnifdec&oh=00_AQW3laD7QDIwwwsUpOuSi5SiWQqBQLK69srjpZUx6bJddA&oe=6B292DD3&dl=1"
+        "download_url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m69/AQNBwC9JIj4Dx7NKoJM7lcVbtssp0O23WhwCSnCgvz5TMGE6PAHkVcV0Pm2Up9Dqx0D9dWajh4fQ6nIrUveFpIb3.mp4?strext=1&_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=t0lzmtQewdUQ7kNvwHmeYUV&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpb19hYWNwXzQ4X2ZyYWdfMl9hdWRpbyIsInhwdl9hc3NldF9pZCI6MzM3NTc4ODA2MDAxNjYzLCJhc3NldF9hZ2VfZGF5cyI6MTM1MywidmlfdXNlY2FzZV9pZCI6MTA1NjgsImR1cmF0aW9uX3MiOjI3MCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcAAAA&_nc_enc=U53eoK1hSrn-v8f1KMmQOwnJTGrzn-5iuJu25mwWWghljLnztbs3lPjMCi7-UVl9MzMfkVNuCXaJvDYWxhwOP4962G4SFeBIZBkn&oh=00_AQXseMKgxarNYiMDQG1ziuHU2JsEOtSfpJCulMjnN73B4w&oe=6B291C98&dl=1"
       },
       {
-        "audio_id": "933329764668111",
-        "duration_in_ms": 197477,
-        "title": "Deep Dark Secrets",
-        "cover_artwork_thumbnail_uri": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/446925685_954729916655478_316426418667770505_n.jpg?stp=c264.0.1289.1289a_dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=uzdnS7jRg9wQ7kNvwEksaMY&_nc_oc=AdoQpUZVgYJav_ybbhxL9SZmvmdG6wIW7CTkX2cWhO_7spvj7cFDczZbqbHRjRBO3-A&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&edm=AOP_XFkEAAAA&_nc_gid=MeZiuuxP8Ri1V_wRrugCNw&oh=00_AQUkhafTsGYi8IVv6S-VBryBXaO8vH26VSIi_I2FTNx2tw&oe=6B2937C9",
-        "display_artist": "Daria Novo",
+        "audio_id": "540038253374475",
+        "duration_in_ms": 161079,
+        "title": "Laconia",
+        "cover_artwork_thumbnail_uri": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/490812936_1222922773171523_6201644697163412558_n.jpg?stp=dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=dZrAZJ67A5YQ7kNvwHHFvXq&_nc_oc=AdqRh-dmKA1IYQyiQJM1GkomZRxeseQgG5uzK_nbwFepkiQcYWJo2qCh2FjWfjlfFBY&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&edm=AOP_XFkEAAAA&_nc_gid=Q7ZmBNaEN_bOOoANFD367Q&oh=00_AQVNUizx1qZjgwJlbNYDNUxeFWPQOh5sCHosizBEVwTONA&oe=6B292642",
+        "display_artist": "Adam Griffith",
         "audio_type": "music",
-        "download_url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m69/AQOsmGj4AMPZTBw49uH6WEf0OwP5iaCoplZQAfD3F-2k2-3bUuK2ocr0HLv31Ogftvi6jkMrmIGL9_vrk7-vj51g.mp4?strext=1&_nc_cat=108&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=nOZGAX1_DIcQ7kNvwG509e4&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpb19hYWNwXzQ4X2ZyYWdfMl9hdWRpbyIsInhwdl9hc3NldF9pZCI6MTA4NzUyODc4MjMwNzAzMiwiYXNzZXRfYWdlX2RheXMiOjEwMjEsInZpX3VzZWNhc2VfaWQiOjEwNTY4LCJkdXJhdGlvbl9zIjoxOTcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcAAAA&_nc_enc=U3uCotXz7-bb6VbWtwKe3sUbJE6sIUrw7CZyFY1I_yEEwVqnZJUXwvavD54heyptQANuFGpL8M2r6HPQ7b5l2VwAQJQmfW7N8tx4&oh=00_AQWihuhagXAVhw1kcdTsvNwbxqpSO2Vrl6kSQRVyFXHJdA&oe=6B292682&dl=1"
+        "download_url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m69/AQNk5eLn15yd0E6Cuz2myNDxW6aCUi4CxQr68pEi4hmcAQTHzIrlMGu9tF1wgKpuOO4nGpUwftoOKQaQCE77pgKB.mp4?strext=1&_nc_cat=107&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=27iI1HU82qoQ7kNvwG3r623&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpb19hYWNwXzQ4X2ZyYWdfMl9hdWRpbyIsInhwdl9hc3NldF9pZCI6MzI0MzIzNTA3MDY0MzQ2LCJhc3NldF9hZ2VfZGF5cyI6MjQyMCwidmlfdXNlY2FzZV9pZCI6MTA1NjgsImR1cmF0aW9uX3MiOjE2MSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcAAAA&_nc_enc=U6LaNkzUJK56XJxjuoYrDeH8EUUe_DL5qSTwFtbsEi-YclXdtNOvwGOxni_TeasGnur_0uQRrn3_pWs1ZOonv87tgkt_0Twn7VwU&oh=00_AQUN41T8Uv7y8qAV0naWdCZ4Lybk1Pey5j5EcNl9fs9XLA&oe=6B2927B7&dl=1"
       },
       {
-        "audio_id": "275476500527361",
-        "duration_in_ms": 155157,
-        "title": "Evidence",
-        "cover_artwork_thumbnail_uri": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/464637279_8517145801738717_7103579135985816589_n.jpg?stp=dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=-RI7SrB0HywQ7kNvwFb59-j&_nc_oc=Ado318OUvMspaCxKHmdq8dJjwDkzTQ1NS1SrnyXEQ5u6wVlwr6mQrYhUSHYKZfqLm6E&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&edm=AOP_XFkEAAAA&_nc_gid=MeZiuuxP8Ri1V_wRrugCNw&oh=00_AQXemxfMPoOIm70hK6tJlzzoq8pvnlMBq4gY8zy_yPjY-g&oe=6B294313",
-        "display_artist": "Dhruv Goel",
+        "audio_id": "1035451992812465",
+        "duration_in_ms": 65066,
+        "title": "Trailer Crash",
+        "cover_artwork_thumbnail_uri": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/568451712_1862318028054615_7997280472331703566_n.jpg?stp=dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=dZTbOhuI73gQ7kNvwG8e28y&_nc_oc=AdoN5nN5FXWFetFrfLQNgbd7WKIibS6gHRisBrh1qTWag3bY3XOGwZDFoq6refo9NxQ&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&edm=AOP_XFkEAAAA&_nc_gid=Q7ZmBNaEN_bOOoANFD367Q&oh=00_AQUi0JllxFDvNWJf0V6FMgUs7ubMCl8kVq7FJt7Jy3QdzA&oe=6B293DC5",
+        "display_artist": "Auralux",
         "audio_type": "music",
-        "download_url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m69/AQPbuas-CQmAFc0s7XfCP2ggv-e1RXAlBFiROt_JXXgBN_m40K12BCkm8Ld81sbpYHWCn9-Ve1qvzLwShep8hAb0.mp4?strext=1&_nc_cat=100&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=6ZL5B7qR05gQ7kNvwEs43oa&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpb19hYWNwXzQ4X2ZyYWdfMl9hdWRpbyIsInhwdl9hc3NldF9pZCI6NDIyNDk3NzEwNDI1NDU4LCJhc3NldF9hZ2VfZGF5cyI6MjM4OCwidmlfdXNlY2FzZV9pZCI6MTA1NjgsImR1cmF0aW9uX3MiOjE1NSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcAAAA&_nc_enc=UyATgalhjMtyCQXi1PT3iC-nuQSUw_mq8gF0vflbII-4khBUtIDq1221GC7qyr30AlwuiftwRiGyWNEIpgYtn41z_9KjfCzexpyD&oh=00_AQUm0_0bBon05turDixqE0paC0NtjolBMShBM5XENcBqmA&oe=6B292476&dl=1"
+        "download_url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m69/AQNsclFmFCRdDfccBDggQ-YRrMpF5nRBdWrh0nyAxc8WCcFuUOF5f7r2BBruUxOydq81oJPBNn8eWuXT7rlUEd15.mp4?strext=1&_nc_cat=104&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=do26Y-F7_30Q7kNvwFw0Xex&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpb19hYWNwXzQ4X2ZyYWdfMl9hdWRpbyIsInhwdl9hc3NldF9pZCI6MTYwNDIwMzAyMTM0NzY4OSwiYXNzZXRfYWdlX2RheXMiOjExOSwidmlfdXNlY2FzZV9pZCI6MTA4MjIsImR1cmF0aW9uX3MiOjY1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcAAAA&_nc_enc=U92E967t-f9yZGAe5pC75oUfb3YDCxG7UrJP5jfqvb4sH8jW-N2U3NWzK5XT9gVrP6prxy7DFd6T4wAJirP9B_HcvpylBZ8JMaA6&oh=00_AQWxZUX86xg4OrtCUp2gkFciQ3TmQejVKUXLaZ08zNqRgg&oe=6B295246&dl=1"
       },
       {
-        "audio_id": "670035671430136",
-        "duration_in_ms": 165050,
-        "title": "Horror In Eb",
-        "cover_artwork_thumbnail_uri": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/463254674_8848662205194754_7278824932744620191_n.jpg?stp=c0.0.1365.1365a_dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=yz7lCZw3UHsQ7kNvwEQ5iGd&_nc_oc=Adp_K7bwq3iAwyWIrVLUJ6Lp-UTJ5xQxSOFDeYqSnU0lmC4EIDOM9Yfwgp-8m8mbwrw&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&edm=AOP_XFkEAAAA&_nc_gid=MeZiuuxP8Ri1V_wRrugCNw&oh=00_AQXIZidB3gkbjTx1ibKp_aE0VQ4KCTNixaCSNwAxenSuhw&oe=6B293BA3",
-        "display_artist": "Brent Bourgeois",
+        "audio_id": "622925966589454",
+        "duration_in_ms": 127550,
+        "title": "Element (Instrumental)",
+        "cover_artwork_thumbnail_uri": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/271559665_255027373425055_2297375129981099136_n.jpg?stp=dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=ceInpjfFKKwQ7kNvwEFp3wL&_nc_oc=AdowhrLLqdRRPx4aMXh-GsxZcDY8BbCdUWFFFhCOfCpEqn5zv28nHjAGw2uYpsq_mn8&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&edm=AOP_XFkEAAAA&_nc_gid=Q7ZmBNaEN_bOOoANFD367Q&oh=00_AQXHzJ4SSmkpK0CFCaysC9iH59kTDxSyFRp4_kgip7S5sQ&oe=6B2920D4",
+        "display_artist": "d.higgs",
         "audio_type": "music",
-        "download_url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m69/AQPEvcqCWwHf18PRHAkCLTUoyX9DLncKD7I4msRH5GPP-cWKB7PzHbVe1CuvWafo7BgjuS3zeBtc-MoS-k1LArwC.mp4?strext=1&_nc_cat=103&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=XGlszVvnJOkQ7kNvwFBoJmU&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpb19hYWNwXzQ4X2ZyYWdfMl9hdWRpbyIsInhwdl9hc3NldF9pZCI6ODY0Njc2MzgyMDg0Njg5LCJhc3NldF9hZ2VfZGF5cyI6MTIwMywidmlfdXNlY2FzZV9pZCI6MTA1NjgsImR1cmF0aW9uX3MiOjE2NSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcAAAA&_nc_enc=U2Llem6YJ6alxSXJ9YGa69YWHtx6wrGR0zUudrr26d7UgKs0FGmqPnpVYuTczg2IBYfr6Db0DsL2I8qVNYPFU7l2Y0sAVvFReZq_&oh=00_AQXKXNfQKt5CtsD-r5R_wOIQ5ub6Mz-j8yfz_HC5ZKDhuw&oe=6B294723&dl=1"
+        "download_url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m69/AQPg2jFO-iFEIrlCOmTYX0nbAynqRkmeydSRyk_Y_7EmnpJgvI9-Ulr6_-VMupXGkTnkvflW_VFrKKksy1sIDaNp.mp4?strext=1&_nc_cat=106&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=WEwDK-enOyMQ7kNvwHi5FCA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpb19hYWNwXzQ4X2ZyYWdfMl9hdWRpbyIsInhwdl9hc3NldF9pZCI6MTgyOTI0MTQ4MDg5NDg1MSwiYXNzZXRfYWdlX2RheXMiOjExNzEsInZpX3VzZWNhc2VfaWQiOjEwNTY4LCJkdXJhdGlvbl9zIjoxMjcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcAAAA&_nc_enc=U6XiY_aj2iSxKiYBG_a-L4bjZOqlujZgjgUuMFpDxSs6KGp3mhEI7RblsDEFEhUNmcuaTVC8OyHiNd5b3zjsDt03xgw-0r1KaAt6&oh=00_AQXxc5I-umQEqDb8LJt5r9ElYYt1C4GYeLze0neLhc6MxQ&oe=6B294BC8&dl=1"
       },
       {
-        "audio_id": "1510322433562000",
-        "duration_in_ms": 153121,
-        "title": "New Day (Instrumental)",
-        "cover_artwork_thumbnail_uri": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/415893583_916288226530660_5955815784762171763_n.jpg?stp=dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=AF_A9JFqpKkQ7kNvwEdrbvc&_nc_oc=Ado0s4lQjG6j8PvlRYc7axAaTkQQRzx4dttabG_xG5O2V1nTL89GTiu2xxfGB73rpcE&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&edm=AOP_XFkEAAAA&_nc_gid=MeZiuuxP8Ri1V_wRrugCNw&oh=00_AQVUllh_KolJhjULGB9YsnS7v7mzDVror1CI-S4NxU-dnA&oe=6B292795",
-        "display_artist": "Tony Dark Eyes",
-        "audio_type": "music",
-        "download_url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m69/AQM5C8XDUX7cY0qjSbZiB0R--0dnp9Cp-X3c3_lHTAkA-cCMxQWPBTqFhuyZ1wxUniu0u1Jg12laAZj6sLG8rvMQ.mp4?strext=1&_nc_cat=107&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=nldKUcoQT_4Q7kNvwEYjGkQ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpb19hYWNwXzQ4X2ZyYWdfMl9hdWRpbyIsInhwdl9hc3NldF9pZCI6MTU4NTEwNDQxMjQ4NjEzOCwiYXNzZXRfYWdlX2RheXMiOjM4NSwidmlfdXNlY2FzZV9pZCI6MTA1NjgsImR1cmF0aW9uX3MiOjE1MywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcAAAA&_nc_enc=U5hyO1iOS3UhvcZwauphsJEOqJZ_AAQbuD0KpNVWGHq9yUzv08PVxzAV4DgDD-E5PPgglv_bYDhDSz93IAELHlxNMt-ndzJKtDvd&oh=00_AQVXwtx9sUfZIGwUsIoLHwkvRszfCkTWjeFs9UyKEdf_iw&oe=6B294403&dl=1"
-      },
-      {
-        "audio_id": "313787387924301",
-        "duration_in_ms": 142700,
-        "title": "Haunted Funhouse",
-        "cover_artwork_thumbnail_uri": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/301515911_425749562870944_7980048336663388167_n.jpg?stp=dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=pZN9088kU_YQ7kNvwGpvXJC&_nc_oc=Ado5DRJzYodgxA5dHcIyrRkx5CkUmkJ8EGuVGZptw9RiumJZL6Zuf6OQrxRtK6LS160&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&edm=AOP_XFkEAAAA&_nc_gid=MeZiuuxP8Ri1V_wRrugCNw&oh=00_AQWjvNIzKLutbE3aT1A0Sr0oi4RFBxpZBATKDLFRf-4_zA&oe=6B293006",
+        "audio_id": "263212660001549",
+        "duration_in_ms": 166224,
+        "title": "It's All Good (Instrumental)",
+        "cover_artwork_thumbnail_uri": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/301515911_425749562870944_7980048336663388167_n.jpg?stp=dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=pZN9088kU_YQ7kNvwG6vRvD&_nc_oc=AdqK3zYaZ1bmuM4yO-pkJ_1kRKOXYFk3FgZddGt_HuLdXl6Fd1uWN0N9xD4G64PA2Cs&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&edm=AOP_XFkEAAAA&_nc_gid=Q7ZmBNaEN_bOOoANFD367Q&oh=00_AQX0PSl5DIYGGw9o_JNgFVednWsNqFdnoC3144ZpAU1nOg&oe=6B293006",
         "display_artist": "Global Genius",
         "audio_type": "music",
-        "download_url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m69/AQMELyP77ENAj5OppmBPHBJspJlm65YMg2XfgF6INmMZ1rvEwiZqc2Jd2EWlAd4T6ijBDKLBbBzgt-SItcjoyluw.mp4?strext=1&_nc_cat=105&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=FW8v5htADQAQ7kNvwF923CC&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpb19hYWNwXzQ4X2ZyYWdfMl9hdWRpbyIsInhwdl9hc3NldF9pZCI6MTEwMDIzMDU2MTI0OTAwNiwiYXNzZXRfYWdlX2RheXMiOjExNzEsInZpX3VzZWNhc2VfaWQiOjEwNTY4LCJkdXJhdGlvbl9zIjoxNDIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcAAAA&_nc_enc=UwH0sd7yPJKadC3rc_qdj86sPvXw68rRoB_L_QB1Omjyv5ynTm9YFbZUKMB5jNeX392yi-W12ITOQefpn4ie-ILtW6ZmH4FLttYb&oh=00_AQX-aQ-3pfuQpEByvK0MfoH7SkwdwsXKSFlY60k1MN_-5Q&oe=6B292195&dl=1"
-      },
-      {
-        "audio_id": "916413666456198",
-        "duration_in_ms": 156019,
-        "title": "Thriller In Maniller",
-        "cover_artwork_thumbnail_uri": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/463254674_8848662205194754_7278824932744620191_n.jpg?stp=c0.0.1365.1365a_dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=yz7lCZw3UHsQ7kNvwEQ5iGd&_nc_oc=Adp_K7bwq3iAwyWIrVLUJ6Lp-UTJ5xQxSOFDeYqSnU0lmC4EIDOM9Yfwgp-8m8mbwrw&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&edm=AOP_XFkEAAAA&_nc_gid=MeZiuuxP8Ri1V_wRrugCNw&oh=00_AQXIZidB3gkbjTx1ibKp_aE0VQ4KCTNixaCSNwAxenSuhw&oe=6B293BA3",
-        "display_artist": "Brent Bourgeois",
-        "audio_type": "music",
-        "download_url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m69/AQPh06aQWGo9MGpRH4JzqG3xrrgeibtc06vfw3_w0OYD7slX2BiqqVUFPU_3LV3sc7C1qazjqjCR3cqzg3od30z6.mp4?strext=1&_nc_cat=107&_nc_sid=ef5aa3&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=X7lvKNr24LYQ7kNvwFxdxWk&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpb19hYWNwXzQ4X2ZyYWdfMl9hdWRpbyIsInhwdl9hc3NldF9pZCI6NDEwNzA0OTUxODEwNDYyLCJhc3NldF9hZ2VfZGF5cyI6MTQxNSwidmlfdXNlY2FzZV9pZCI6MTA1NjgsImR1cmF0aW9uX3MiOjE1NiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcAAAA&_nc_enc=U0Fyn1s3SEyXYf2LG9_T1a8yeOspRIubwxQcL0FTMzy9_FhqvzO2PeC28VX9YMoTqxUUH5j3e5QBJxEaXGfsIJzof4A2bM9Vg1JE&oh=00_AQXqm6-tcHWA_NybahFOnL_gBGYaOvI5HuH5FJ1Mvaz3CQ&oe=6B294593&dl=1"
+        "download_url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m69/AQPJxVi0kAyBZ0VSH5kVXUdTP7XDtzQTO289Jtp1wZXRyKGMcm-lDobvi6z7uOJ6TelXLXiDXjedH3d7piua5CON.mp4?strext=1&_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=M53XSZtjmyYQ7kNvwGfdg0A&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpb19hYWNwXzQ4X2ZyYWdfMl9hdWRpbyIsInhwdl9hc3NldF9pZCI6MTE0NjYzMDQ1NjYxMzA1MywiYXNzZXRfYWdlX2RheXMiOjEyMDMsInZpX3VzZWNhc2VfaWQiOjEwNTY4LCJkdXJhdGlvbl9zIjoxNjYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcAAAA&_nc_enc=U_imJjb4aQ9BFy9_yAbFSTWsYGdyBoiIphvO2gwa-1jF9xLDAPPiCJweauF7U7c98mVud5v-pCJIOPOeRt0ZawnCsYm-lrxeRtxP&oh=00_AQXOg2Ls3ZkYW_fxDiHx9nw3eGgjDFVjrzsnZOEqubMTbw&oe=6B294EC0&dl=1"
       }
     ]
   }
