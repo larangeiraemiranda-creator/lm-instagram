@@ -185,9 +185,14 @@
       "media/2026-12-22-temporada-condominio/05.jpg",
       "media/2026-12-22-temporada-condominio/06.jpg"
     ],
-    "status": "pendente",
+    "status": "publicado",
     "approved_by": "João",
-    "approved_at": "2026-12-17"
+    "approved_at": "2026-12-17",
+    "result": {
+      "media_id": "18109553510663869",
+      "permalink": "https://www.instagram.com/p/DhRF-96GBJ7/",
+      "published_at": "2026-12-22T22:09:32.221151+00:00"
+    }
   },
   {
     "id": "2026-12-23-pensao-whatsapp",
