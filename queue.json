@@ -223,9 +223,14 @@
     "media": [
       "media/2026-12-24-injecao-farmacia/01.jpg"
     ],
-    "status": "pendente",
+    "status": "publicado",
     "approved_by": "João",
-    "approved_at": "2026-12-17"
+    "approved_at": "2026-12-17",
+    "result": {
+      "media_id": "18044382404848065",
+      "permalink": "https://www.instagram.com/p/DhVhF2NDbWS/",
+      "published_at": "2026-12-24T15:23:53.722139+00:00"
+    }
   },
   {
     "id": "2026-12-25-natal",
